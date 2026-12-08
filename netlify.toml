@@ -1,0 +1,3 @@
+[build]
+  command = "python3 build.py https://itacloud.netlify.app"
+  publish = "site"

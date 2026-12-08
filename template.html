@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>itacloud | לימוד קלוד לילדים עם איתי – טיפים ומצגות לבניית אתרים</title>
+<meta name="description" content="itacloud – האתר של איתי: טיפים קצרים לילדים לבניית אתרים עם Claude (קלוד). כל סרטון מגיע עם מצגת שרצה יחד איתו.">
+<link rel="canonical" href="{{BASE}}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="itacloud">
+<meta property="og:title" content="itacloud | לימוד קלוד לילדים">
+<meta property="og:description" content="טיפים קצרים לילדים לבניית אתרים עם Claude, עם מצגת לכל סרטון.">
+<meta property="og:url" content="{{BASE}}/">
+<meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#2d6fc2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='5' width='28' height='22' rx='5' fill='%232d6fc2'/%3E%3Cpath d='M13 11v10l9-5z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">{{LD}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&family=Varela+Round&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f7fd;--ink:#14203f;--soft:#5b6684;--line:#d9e3f3;--card:#fff;--cob:#2d6fc2;--navy:#1d3f91;--sky:#dbe9fb;--sun:#ffd65c;--coral:#e8683f}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Varela Round",Rubik,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;min-height:44px;padding:0 18px;font-weight:700;background:var(--sky);color:var(--navy)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.top{background:var(--card);border-bottom:2px solid var(--line);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 24px Rubik,sans-serif;color:var(--coral)}
+.logo i{width:34px;height:26px;border-radius:6px;background:var(--cob);position:relative;box-shadow:4px 4px 0 var(--sun)}
+.logo i::after{content:"";position:absolute;top:7px;left:13px;border-left:10px solid #fff;border-block:6px solid transparent}
+.top small{color:var(--soft);font-size:15px}
+.hero{padding:clamp(28px,5vw,64px) 0 16px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+.hero h1{font-weight:900;font-size:clamp(34px,5vw,56px);color:var(--navy)}
+.hero h1 span{color:var(--coral)}
+.hero p{color:var(--soft);font-size:18px;max-width:32em}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;text-decoration:none;font:700 18px Rubik,sans-serif;padding:12px 24px;border-radius:999px;box-shadow:0 6px 0 #c4502c;margin-top:10px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--sky);color:var(--navy);text-decoration:none;font:700 17px Rubik,sans-serif}
+.cta::before{content:"";border-left:12px solid #fff;border-block:8px solid transparent}
+.art{width:100%;height:auto}
+h2.sec{font-weight:900;font-size:clamp(30px,4vw,42px);color:var(--navy);text-align:center;margin:36px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;padding-bottom:40px}
+.card{--st:var(--cob);--fill:#dbe9fb;background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 10px 24px -16px #1d3f9166;display:flex;flex-direction:column;transition:transform .2s}
+.card:nth-child(odd){--fill:var(--sun)}.card:nth-child(4n+2),.card:nth-child(4n+3){--st:var(--coral)}
+.card:hover{transform:translateY(-4px)}
+.card>a{text-decoration:none;display:block}
+.mini{aspect-ratio:16/10;border-top:8px solid var(--st);padding:16px;background:var(--fill);color:var(--navy);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.mini h3{font-weight:900;font-size:21px}
+.mini small{display:block;font:700 14px Rubik,sans-serif;color:var(--st);margin-bottom:6px}
+.mini svg{width:64px;height:64px}
+.bar{display:flex;align-items:center;gap:10px;background:var(--st);padding:8px 14px;color:#fff}
+.bar::before{content:"";border-left:11px solid #fff;border-block:7px solid transparent}
+.bar i{flex:1;height:4px;border-radius:2px;background:#ffffff70}
+.bar span{font:600 13px Rubik,sans-serif}
+.meta{padding:12px 16px 16px;font-size:15px}
+.meta p{margin:0 0 6px;color:var(--navy);font-weight:600}
+.meta ol{margin:0;padding-inline-start:20px;color:var(--soft);font-size:14px}
+/* player */
+#player{padding:24px 0 40px}
+.pbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px}
+.pbar h2{flex:1 1 260px;font-weight:900;font-size:clamp(24px,3vw,34px);color:var(--navy)}
+.pgrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:start}
+.vid{aspect-ratio:9/16;max-height:78vh;width:100%;border-radius:18px;overflow:hidden;background:#000}
+.vid iframe,.vid>div{width:100%;height:100%;border:0;display:block}
+.stage{container-type:inline-size;aspect-ratio:16/9;border-radius:20px;color:#fff;padding:5.5cqi 6cqi;display:flex;flex-direction:column;position:relative;overflow:hidden;background:var(--cob);box-shadow:0 24px 50px -28px #0009}
+.stage::before{content:"";position:absolute;inset-inline-end:-12cqi;top:-14cqi;width:42cqi;aspect-ratio:1;border-radius:50%;background:#ffffff1c}
+.stage::after{content:"";position:absolute;inset-inline-start:0;bottom:0;height:1.2cqi;width:var(--p,0%);background:#ffffffb0;transition:width .25s linear}
+.s-n{font:600 1.9cqi Rubik,sans-serif;opacity:.85;display:flex;justify-content:space-between}
+.s-t{font:900 5.4cqi/1.12 Rubik,sans-serif;margin:3cqi 0 2.4cqi;max-width:85%}
+.s-b{margin:0;padding-inline-start:3.4cqi;font-size:2.8cqi;line-height:1.45;display:grid;gap:1.1cqi;max-width:88%}
+.s-k{margin-top:auto;align-self:flex-start;background:#fff;color:var(--navy);border-radius:1.4cqi;padding:1.2cqi 2.2cqi;font:700 2.6cqi Rubik,sans-serif}
+.s-k:empty{display:none}
+.in{animation:in .45s ease both}@keyframes in{from{opacity:0;transform:translateY(2.5cqi)}}
+@media (prefers-reduced-motion:reduce){.in{animation:none}.card{transition:none}}
+#chips{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+#chips button{width:100%;display:flex;gap:10px;align-items:center;text-align:start;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:8px 12px;font-weight:600;color:var(--ink)}
+#chips time{font:600 14px Rubik,sans-serif;color:var(--soft)}
+#chips .on button{border-color:var(--coral)}
+.hint{color:var(--soft);font-size:14px;margin-top:10px}
+footer{border-top:2px solid var(--line);background:var(--card);padding:22px 0;color:var(--soft);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.art{max-width:300px;margin:auto;display:block}.pgrid{grid-template-columns:minmax(0,1fr)}.vid{max-height:70vh;max-width:340px;margin:auto}.mini{aspect-ratio:auto;min-height:140px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="#"><i></i>itacloud</a><small>לימוד קלוד לילדים</small></div></header>
+<main>
+ <div id="home">
+  <section class="wrap hero">
+   <div>
+    <h1><span>itacloud</span>: לומדים לבנות אתרים עם Claude</h1>
+    <p>היי, זה איתי! כאן נמצאים כל הטיפים מהערוץ שלי לבניית אתרים עם Claude (קלוד). כל סרטון מגיע עם מצגת שרצה יחד איתו, ככה שקל לעקוב ולהעתיק את הפרומט. מתאים לילדים מגיל 9.</p>
+    <a class="cta" id="latest" href="#v-{{FIRST}}">לטיפ החדש ביותר</a>
+   </div>
+   <svg class="art" viewBox="0 0 320 260" role="img" aria-label="מחשב נייד עם סרטון ושקופיות">
+    <ellipse cx="160" cy="236" rx="130" ry="14" fill="#1d3f91" opacity=".1"/>
+    <rect x="58" y="30" width="190" height="118" rx="14" fill="#2d6fc2"/><rect x="70" y="42" width="166" height="94" rx="8" fill="#dbe9fb"/>
+    <circle cx="153" cy="89" r="24" fill="#e8683f"/><path d="M146 77v24l20-12z" fill="#fff"/>
+    <rect x="80" y="122" width="146" height="5" rx="2.5" fill="#fff"/><rect x="80" y="122" width="58" height="5" rx="2.5" fill="#e8683f"/>
+    <rect x="24" y="150" width="258" height="70" rx="12" fill="#3b6fb6"/><rect x="24" y="150" width="258" height="12" rx="6" fill="#2d6fc2"/>
+    <rect x="128" y="196" width="50" height="10" rx="5" fill="#2d6fc2"/>
+    <g transform="rotate(-8 262 86)"><rect x="222" y="58" width="82" height="56" rx="8" fill="#ffd65c"/><rect x="232" y="70" width="44" height="7" rx="3.5" fill="#1d3f91"/><rect x="232" y="84" width="60" height="5" rx="2.5" fill="#1d3f91" opacity=".45"/><rect x="232" y="95" width="50" height="5" rx="2.5" fill="#1d3f91" opacity=".45"/></g>
+    <g transform="rotate(7 40 70)"><rect x="6" y="44" width="70" height="48" rx="8" fill="#e8683f"/><rect x="16" y="56" width="38" height="6" rx="3" fill="#fff"/><rect x="16" y="68" width="48" height="4" rx="2" fill="#fff" opacity=".7"/></g>
+    <path d="M276 22l4 9 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#ffd65c"/><circle cx="34" cy="128" r="6" fill="#ffd65c"/><circle cx="296" cy="140" r="4" fill="#e8683f"/>
+   </svg>
+  </section>
+  <section class="wrap">
+   <h2 class="sec">כל הטיפים ({{COUNT}})</h2>
+   <div class="grid">
+{{CARDS}}
+   </div>
+  </section>
+ </div>
+ <section id="player" class="wrap" hidden>
+  <div class="pbar"><a href="#" class="back">→ לכל הטיפים</a><h2 id="ptitle"></h2></div>
+  <div class="pgrid">
+   <div class="vid"><div id="yt"></div></div>
+   <div><div class="stage" id="stage"></div><ol id="chips"></ol><p class="hint">לוחצים על שקופית כדי לקפוץ לאותו רגע בסרטון.</p></div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap">itacloud · האתר של איתי ללימוד קלוד לילדים. הסרטונים מוצגים מיוטיוב. Claude הוא מוצר של Anthropic, והאתר הזה לא קשור לחברה.</div></footer>
+<script>
+{
+const D={{DATA}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const ACC=['#2d6fc2','#e8683f','#1d3f91','#c4502c','#3b6fb6','#7a3fd1'];
+let cur=null,idx=-1,player=null,timer=null,apiReady=null;
+function loadApi(){if(apiReady)return apiReady;apiReady=new Promise(ok=>{window.onYouTubeIframeAPIReady=ok;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s)});return apiReady}
+function route(){
+  const m=location.hash.match(/^#v-(.+)$/),d=m&&D.find(x=>x.id===decodeURIComponent(m[1]));
+  if(!d){stop();$('#player').hidden=true;$('#home').hidden=false;document.title='itacloud | לימוד קלוד לילדים עם איתי – טיפים ומצגות לבניית אתרים';return}
+  open(d);
+}
+function stop(){clearInterval(timer);timer=null;if(player){try{player.destroy()}catch(e){}player=null;$('.vid').innerHTML='<div id="yt"></div>'}cur=null}
+async function open(d){
+  stop();cur=d;idx=-1;$('#home').hidden=true;$('#player').hidden=false;scrollTo(0,0);
+  $('#ptitle').textContent=d.title;document.title=d.title+' | itacloud';
+  $('#stage').style.background=ACC[D.indexOf(d)%ACC.length];
+  $('#chips').innerHTML=d.slides.map((s,i)=>`<li data-i="${i}"><button><time>${fmt(s.t)}</time><span>${esc(s.title)}</span></button></li>`).join('');
+  show(0);
+  await loadApi();if(cur!==d)return;
+  player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:d.id,playerVars:{rel:0,playsinline:1,modestbranding:1}});
+  timer=setInterval(sync,200);
+}
+function t(){try{return player&&player.getCurrentTime?player.getCurrentTime()||0:0}catch(e){return 0}}
+function sync(){if(!cur)return;const now=t(),s=cur.slides;let i=0;s.forEach((x,k)=>{if(x.t<=now+.05)i=k});
+  const end=s[i+1]?.t??cur.duration;$('#stage').style.setProperty('--p',Math.min(100,(now-s[i].t)/Math.max(1,end-s[i].t)*100)+'%');if(i!==idx)show(i)}
+function show(i){idx=i;const s=cur.slides[i],st=$('#stage');
+  st.innerHTML=`<div class="s-n"><span>${i+1} / ${cur.slides.length}</span><span>${fmt(s.t)}</span></div><h3 class="s-t">${esc(s.title)}</h3><ul class="s-b">${s.bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul><div class="s-k">${esc(s.key)}</div>`;
+  st.classList.remove('in');void st.offsetWidth;st.classList.add('in');
+  document.querySelectorAll('#chips li').forEach(li=>li.classList.toggle('on',+li.dataset.i===i))}
+$('#chips').addEventListener('click',e=>{const li=e.target.closest('li');if(!li||!cur)return;const s=cur.slides[+li.dataset.i];show(+li.dataset.i);try{player.seekTo(s.t,true);player.playVideo()}catch(e){}});
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
