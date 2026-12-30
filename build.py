@@ -36,3 +36,7 @@ open(os.path.join(out, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSite
 open(os.path.join(out, "googlec27b5ae84f6de186.html"), "w").write("google-site-verification: googlec27b5ae84f6de186.html")
 open(os.path.join(out, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc><lastmod>{decks[0]["published"]}</lastmod></url></urlset>\n')
 print("built", len(decks), "decks for", BASE)
+# Files in media/ are served as they are, under /media/
+import shutil
+if os.path.isdir(os.path.join(here, "media")):
+    shutil.copytree(os.path.join(here, "media"), os.path.join(out, "media"), dirs_exist_ok=True)
